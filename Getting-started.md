@@ -1,5 +1,4 @@
 ## Short presentation
----
 
 Before describing how to get it running, let's describe in a few lines what flemzerd is about:
 
@@ -14,7 +13,6 @@ The goal of this tool is to ease away the unpleasing following sequence of tasks
 * Refresh your media center to see the downloaded files
 
 ## Install
----
 
 * Download the latest release from GitHub: [Releases](https://github.com/macarrie/flemzerd/releases)
 * Launch the install via the Makefile:
@@ -32,10 +30,8 @@ make update
 ```
 
 ## Using flemzerd
----
 
 #### Setup environment
----
 
 Flemzerd acts as an orchestrator for different external services (download client, torrent indexer, watchlist). For flemzerd to function properly, all these services must be started and available from the server running flemzerd, and then configured into flemzerd.
 
@@ -50,7 +46,6 @@ The services/configuration needed are the following:
 More information about general concepts of flemzerd, configuration options and modules can be found of the rest of this documentation.
 
 #### How to start
----
 
 * Run with all dependencies preconfigured (recommended):
 ```
@@ -75,7 +70,6 @@ docker run -v "/etc/flemzerd/flemzerd-docker.toml:/etc/flemzerd/flemzerd.toml" -
 
 
 ## Build from source
----
 
 If released packages are not for you (wrong architecture, want to follow latest dev), flemzerd can be built from source.
 
@@ -94,7 +88,6 @@ make build
 This will generate a package under the `package/` folder, which is the same as the ones that can be downloaded as releases on Github. Install and update work as described previously.
 
 #### Build docker image from sources
----
 
 With docker installed, build a docker image for the latest code with:
 ```
