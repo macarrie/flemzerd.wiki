@@ -8,3 +8,6 @@
 * [Indexers](https://github.com/macarrie/flemzerd/wiki/Indexers)
 * [Downloaders](https://github.com/macarrie/flemzerd/wiki/Downloaders)
 * [Mediacenters](https://github.com/macarrie/flemzerd/wiki/Mediacenters)
+
+#### Monitoring
+* [Shinken/Nagios Plugin](https://github.com/macarrie/flemzerd/wiki/Monitoring)
