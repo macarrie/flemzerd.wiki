@@ -63,6 +63,14 @@ Number of hours to wait before trying to download recently released movie (torre
 [interface]
     enabled = true
     port = 8400
+                                                                                                                                                                                                                            
+    use_ssl = true                                                                                                                                                                                                           
+    ssl_cert = "/var/lib/flemzerd/certs/cert.pem"                                                                                                                                                                                         
+    ssl_server_key = "/var/lib/flemzerd/certs/privkey.pem"                                                                                                                                                                                
+                                                                                                                                                                                                                              
+    [interface.auth]                                                                                                                                                                                                         
+        username = "admin"                                                                                                                                                                                                   
+        password = "flemzerd"
 ```
 
 ##### Options explanation
@@ -70,6 +78,17 @@ Number of hours to wait before trying to download recently released movie (torre
    Enable web interface
 * `port` (default: `8400`)<br />
   Access port to web interface
+* `use_ssl` (default: `true`)<br />
+  Serve web interface via SSL
+* `ssl_cert` (default: `/var/lib/flemzerd/certs/cert.pem`)<br />
+  Path to SSL cert. By default, flemzerd comes with self signed certificates. Those should be changed when possible with real certificates.
+* `ssl_server_key` (default: `/var/lib/flemzerd/certs/privkey.pem`)<br />
+  Path to SSL server key
+* **Authentication**:
+  * `username` (default: `admin`)<br />
+    Username used to log into the web interface
+  * `password` (default: `flemzerd`)<br />
+    Password used to log into the web interface. This should be changed and caused a configuration error displayed in the web interface if the default value is used.
 
 ### Providers declaration
 ```
