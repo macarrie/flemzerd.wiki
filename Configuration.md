@@ -22,9 +22,14 @@ The configuration file is organized in different sections, each section correspo
 ```
 [system]
     check_interval = 15
+    healthcheck_interval = 5
     torrent_download_attempts_limit = 5
     track_shows = true
     track_movies = true
+    automatic_movie_download = false
+    automatic_show_download = true
+    show_download_delay = 12
+    movie_download_delay = 168
     preferred_media_quality = "720p"
     excluded_release_types = "cam,screener,telesync,telecine"
 ```
@@ -32,12 +37,22 @@ The configuration file is organized in different sections, each section correspo
 ##### Options explanation
 * `check_interval` (default: `15`)<br />
 flemzerd checks regularly for new movies  and shows from watchlists and new episodes from tracked TV shows. This option sets the check interval (in minutes).
+* `healthcheck_interval` (default: `5`)<br />
+flemzerd regularly checks the state of its modules (providers, indexers, notifiers, etc...). This option sets the healthcheck interval (in minutes).
 * `torrent_download_attempts_limit` (default: `5`)<br />
 Failure to download torrent can happen. flemzerd waits by default for 5 torrent download failures before marking the download as failed. This options sets the number of download failures needed to consider the media download as failed
 * `track_shows` (default: `true`)<br />
 Track and download TV shows episodes found in Watchlists. Set to `false` to disable TV show handling.
 * `track_movies` (default: `true`)<br />
 Track and download movies found in Watchlists. Set to `false` to disable movies handling.
+* `automatic_movie_download` (default: `false`)<br />
+Download movies automatically as soon as added in flemzerd. If `false`, movie download will have to be triggered manually in the Web interface.
+* `automatic_show_download` (default: `true`)<br />
+Download episodes automatically as soon as added in flemzerd. If `false`, episode download will have to be triggered manually in the Web interface.
+* `show_download_delay` (default: `12`)<br />
+Number of hours to wait before trying to download recently released episode (torrents may not be available immediately.
+* `movie_download_delay` (default: `168` ~ 1 week)<br />
+Number of hours to wait before trying to download recently released movie (torrents may not be available immediately.
 * `preferred_media_quality` (default: `720p`)<br />
   When getting torrents for media, flemzerd can sort them by quality, putting the one you chose in this option first. Possible values are: 480p, 576p, 720p, 900p, 1080p, 1440p, 2160p, 5k, 8k, 16k
 * `excluded_release_types` (default: `cam, screener, telesync, telecine`)<br />
