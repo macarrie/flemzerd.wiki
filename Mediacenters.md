@@ -24,7 +24,7 @@ The port for RPC calls that Kodi uses to allow remote control in not presented i
 * Enable `jellyfin` MediaCenter in configuration file
 ```
 [mediacenters]
-    [mediacenters.kodi]
+    [mediacenters.jellyfin]
         address = "http://address"
         port = 8096
         apikey = "jellyfin_api_key"
